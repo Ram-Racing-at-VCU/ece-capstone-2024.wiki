@@ -3,7 +3,7 @@ Welcome to the ece-capstone-2024 wiki!
 @cable @david @derek do stuff here...
 
 Board turn-on procedure:
-1. Disconnect the lab power supply from the board. Remove the nucleo completely.
+1. Disconnect the lab power supply from the board. Remove the Nucleo completely.
 2. Turn on the power supply and set it to 12.6v
 3. Connect it to the 2-pin header near the top of the board, labeled J5
 4. Verify the current is low, without the Nucleo it should be practically zero
