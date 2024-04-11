@@ -1,0 +1,3 @@
+Welcome to the ece-capstone-2024 wiki!
+
+@cable @david @derek do stuff here...
