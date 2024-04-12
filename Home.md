@@ -1,4 +1,5 @@
-Welcome to the ece-capstone-2024 wiki!
+# ECE 24-404 Official Wiki
+## "Optimizing Motor Control for Electric Vehicles"
 
 @cable @david @derek do stuff here...
 
