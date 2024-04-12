@@ -11,9 +11,10 @@ This project was inspired by the Formula SAE EV collegiate design series. Formul
 <br><br>
 <figure>
 <img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360" />
-<figcaption>Fig.1 - Trulli, Puglia, Italy.</figcaption>
+<figcaption>FSAE Car in Action</figcaption>
 </figure>
-<br>
+
+
 ## The EV Dilemma
 INSERT INFORMATION ABOUT WHY EV's ARE NOT EFFICIENT AND WE ARE MAKING THEM BETTER
 
