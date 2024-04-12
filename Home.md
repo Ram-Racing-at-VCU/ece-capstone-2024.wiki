@@ -11,3 +11,6 @@ Board turn-on procedure:
 6. Attach the Nucleo with the USB connector facing downwards, away from the headers. Verify the current consumption is still low and that the bottom 3 test points read -3.3v, 1.24v, and 1.24v
 7. Connect the USB cable to the nucleo AFTER the nucleo is powered on
 8. After testing, disconnecting USB, then turn off the power supply
+
+Nucleo-G431KB Board Pinout:
+![image](https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/87318838/9526b83e-3f61-4436-a3ba-1887dff1a440)
