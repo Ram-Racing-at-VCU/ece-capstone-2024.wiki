@@ -1,5 +1,5 @@
-# ECE 24-404 Official Wiki
-## "Optimizing Motor Control for Electric Vehicles"
+**ECE 24-404 Official Wiki**
+**"Optimizing Motor Control for Electric Vehicles"**
 
 @cable @david @derek do stuff here...
 
