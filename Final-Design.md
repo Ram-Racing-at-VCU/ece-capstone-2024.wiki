@@ -1,0 +1,1 @@
+Insert pictures and brief descriptions of the final iteration of the board and motor.
