@@ -1,1 +1,1 @@
-b
+Insert information about the motivation for the project (FSAE, EVs, etc) and why our project matters to anyone reading it.
