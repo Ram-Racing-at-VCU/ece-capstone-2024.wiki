@@ -1,1 +1,3 @@
 Insert information about the motivation for the project (FSAE, EVs, etc) and why our project matters to anyone reading it.
+
+This project was inspired by the Formula SAE EV collegiate design series. Formula SAE is a student design competition organized by SAE International (previously known as the Society of Automotive Engineers, SAE). Virginia Commonwealth University (VCU) has participated in the Formula SAE competition since its inception in 2010....
