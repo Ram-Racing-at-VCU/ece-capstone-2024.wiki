@@ -27,7 +27,7 @@ Design Procedure: See DRV datasheet page 63 for the original reference guide.
 
 1. MOSFET Support
 
-With sinusoidal commutation: max 111 nC Q_g
+With sinusoidal commutation: max 111 nC Q_g (with our MOSFET, f_PWM(max) ~ 74 kHz)
 
 2. I_DRIVE Configuration
 
