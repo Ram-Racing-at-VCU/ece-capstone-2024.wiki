@@ -32,9 +32,11 @@ With sinusoidal commutation: max 111 nC Q_g
 2. I_DRIVE Configuration
 
 I_DRIVEP > Q_gd / t_r
+
 I_DRIVEN > Q_gd / t_f
 
 I_DRIVEP range: 33 to 99 mA (chose 80 mA)
+
 I_DRIVEN range: 66 to 198 mA (chose 160 mA)
 
 3. V_DS OCP Configuration
@@ -49,6 +51,7 @@ V_O = 1.4 V
 R_SENSE = 2 mOhm
 
 Note: ADC max input is 2.5 V so:
+
 A_Vmax = ((V_vref / 2) - V_SOx) / ( I * R_SENSE) = (1.65 - 2.5) / (-40 * 0.002) = 10.625 (chose 10 V/V)
 
 5. Buck regulator:
