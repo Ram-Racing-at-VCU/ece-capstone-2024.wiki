@@ -7,7 +7,8 @@ relatively low switching frequencies, leading to higher Total Harmonic Distortio
 such as audible noise and higher temperatures. Furthermore, commonly used sub-optimal control methods, 
 such as Proportional-Integral-Derivative (PID), lead to poor dynamic handling and inefficient control.
 
-This project was inspired by the Formula SAE EV collegiate design series. Formula SAE is a student design competition organized by SAE International (previously known as the Society of Automotive Engineers, SAE). Virginia Commonwealth University (VCU) has participated in the Formula SAE competition since its inception in 2010....
+This project was inspired by the Formula SAE EV collegiate design series. Formula SAE is a student design competition organized by SAE International (previously known as the Society of Automotive Engineers, SAE). Virginia Commonwealth University (VCU) has participated in the Formula SAE competition since its inception in 2010. In the past decade the team has built two cars and competed in 2017 and 2019. With the global market moving to environmental solutions for transportation, there is a recent push to move towards electric vehicles. The team's goal is to redefine the formula vehicle and create our newest iteration to be an all-electric vehicle. 
+
 <br><br>
 <figure>
 <img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360" />
