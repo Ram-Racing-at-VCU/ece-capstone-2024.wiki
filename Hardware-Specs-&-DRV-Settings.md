@@ -1,6 +1,6 @@
 This is a complete reference calculation to use for testing. Actual parameters like PWM frequency and rise/fall times can be adjusted later.
 
-- Gate driver: [DRV8323RS](https://www.ti.com/lit/ds/symlink/drv8323r.pdf) (TI 3-phase smart gate driver, integrated buck regulator, current sense amplifiers, SPI configuration)
+- Gate driver: <a href="https://www.ti.com/lit/ds/symlink/drv8323r.pdf" target="_blank">DRV8323RS</a> (TI 3-phase smart gate driver, integrated buck regulator, current sense amplifiers, SPI configuration)
 - Transistors: [PSMN0R9-25YLD](https://assets.nexperia.com/documents/data-sheet/PSMN0R9-25YLD.pdf) (Nexperia N-Channel MOSFET, integrated Schottky-like diode)
 - Motor: [Castle 1406-3800kv](https://www.castlecreations.com/en/castle-1406-sensored-motor-3800kv-060-0071-00) (Modified with custom encoder)
 - Encoder: [RMB20 with AM4096](https://www.rls.si/eng/fileuploader/download/download/?d=1&id=135&title=Data+sheet%3A+RMB20+encoder+module+with+AM4096+%28RMB20D04%29) (BC configuration, complementary analog sine outputs, max 60,000 RPM)
