@@ -11,7 +11,7 @@ This project was inspired by the Formula SAE EV collegiate design series. Formul
 
 <br><br>
 <figure>
-<img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360" />
+<img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360" class="center" />
 <figcaption>FSAE Car in Action</figcaption>
 </figure>
 
@@ -23,4 +23,17 @@ Electric vehicles have become increasingly popular as a means of addressing envi
 
 Current automotive control systems rely on a variation of parameters, where parameters are finely tuned until acceptable performance is achieved. PID control has become the standard in industry due to its ability to control non-chaotic systems without a deep understanding of the internal dynamics of said systems. This approach worked well for internal combustion (IC) vehicles due to the complex dynamics of their motors. However, with the emergence of electric vehicles (EVs), one benefit of electric motors is that the dynamics of electric motors are fairly well known. While they are indeed non-linear systems, most controllers assume a linear point in the initial conditions and implement PID control at that particular point. While this does the task well, it is not considered optimal. Recent innovations in control theory have proven that energy consumption can be reduced without sacrificing performance, with optimal control architectures. Based on these findings, the team concludes that if a hypothetical, optimal, motor controller can produce similar results, carbon emissions may be reduced by nearly 50%, or 2.06 million metric tons per million cars in a year.
 
-## The thing
+## A Greener Tomorrow
+EVs have primarily been a topic of discussion around the environment due to their alternative energy
+source. Instead of using oil as fuel, EVs are known for their sophisticated battery technology and electric drivetrain. The issue still standing is that alternative energy sources have their inefficiencies. Battery
+technology has improved, but the materials used and lifespan remain a concern. While this project
+does not directly assess the shortcomings of large-scale batteries, we consider the ways that steps can
+be taken toward improving efficiency where we can. We can take steps toward preserving the natural
+resources consumed by large batteries by improving the systems that they’re driving.
+
+Another major impact in the environmental sector pertains to the packaging and shipment of transistors.
+Currently, the plastic packaging in a MOSFET accounts for about 50% of the cost of the device when
+shipped to the customer. GaN FETs are manufactured in a way that the protective plastic coating is applied
+during the initial production of the chip, rather than at the end. This saves an extra step while reducing
+costs for manufacturers. These savings would then presumably be passed onto the consumer. The reduction of “costly and bulky plastic package” reduces strain on the environment in a way that will become
+more evident as transistors continue to climb in demand.
