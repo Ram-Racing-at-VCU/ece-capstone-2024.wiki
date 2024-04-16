@@ -1,5 +1,3 @@
-Insert information about the motivation for the project (FSAE, EVs, etc) and why our project matters to anyone reading it.
-
 # Background
 Today's demand for high-performance Electric Vehicles (EVs) has created a need for motor drive systems 
 that can efficiently handle dynamic situations and decrease energy waste. Current motor control systems use 
@@ -9,15 +7,14 @@ such as Proportional-Integral-Derivative (PID), lead to poor dynamic handling an
 
 This project was inspired by the Formula SAE EV collegiate design series. Formula SAE is a student design competition organized by SAE International (previously known as the Society of Automotive Engineers, SAE). Virginia Commonwealth University (VCU) has participated in the Formula SAE competition since its inception in 2010. In the past decade the team has built two cars and competed in 2017 and 2019 and in 2023 rebranded to Ram Racing, to emphasize a shift beyond traditional gas powered FSAE cars. With the global market moving to environmental solutions for transportation, there is a recent push to move towards electric vehicles. The team's goal is to redefine the formula vehicle and create our future iteration to be an all-electric vehicle.
 
-<br><br>
-<figure>
-<img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360" class="center" />
-<figcaption>FSAE Car in Action</figcaption>
-</figure>
+<br>
+<div style="text-align: center;">
+    <img src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/24575722/44fe4556-ae13-480f-9536-9e8d63104337" width="600" height="360"/>
+</div>
+
 
 
 ## The EV Dilemma
-INSERT INFORMATION ABOUT WHY EV's ARE NOT EFFICIENT AND WE ARE MAKING THEM BETTER
 
 Electric vehicles have become increasingly popular as a means of addressing environmental concerns associated with modern transportation. However, there is growing apprehension regarding the cost and efficiency of these vehicles, given that they are still in the early stages of development and manufacturing. While electric vehicles are considered environmentally friendly, significant technological advancements are needed in the automotive industry to make them a viable option for consumers. One particular area of concern is energy, encompassing both consumption and storage. Additionally, electric vehicles employ PID (Proportional Integral Derivative) control, a controller design that has been widely used in the automotive industry since the 1930s.
 
