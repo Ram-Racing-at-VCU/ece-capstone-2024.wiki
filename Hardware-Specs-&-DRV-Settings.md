@@ -25,11 +25,11 @@ Design Procedure: See DRV datasheet page 63 for the original reference guide.
 | Sense resistor power rating | P_SENSE | 2 W |
 | System ambient temperature | T_A | 25 C |
 
-1. MOSFET Support
+**1. MOSFET Support**
 
 With sinusoidal commutation: max 111 nC Q_g (with our MOSFET, f_PWM(max) ~ 74 kHz)
 
-2. I_DRIVE Configuration
+**2. I_DRIVE Configuration**
 
 I_DRIVEP > Q_gd / t_r
 
@@ -39,13 +39,13 @@ I_DRIVEP range: 33 to 99 mA (chose 80 mA)
 
 I_DRIVEN range: 66 to 198 mA (chose 160 mA)
 
-3. V_DS OCP Configuration
+**3. V_DS OCP Configuration**
 
 V_DS_OCP > I_max * R_DS(on)
 
 80 * 0.85e-3 = 0.068 V minimum (chose 0.13 V)
 
-4. Current Sense Amplifier configuration
+**4. Current Sense Amplifier Configuration**
 
 V_O = 1.4 V
 R_SENSE = 2 mOhm
@@ -54,6 +54,6 @@ Note: ADC max input is 2.5 V so:
 
 A_Vmax = ((V_vref / 2) - V_SOx) / ( I * R_SENSE) = (1.65 - 2.5) / (-40 * 0.002) = 10.625 (chose 10 V/V)
 
-5. Buck regulator:
+**5. Buck Regulator**
 
 We used the TI tool to configure this, see the schematic for values.
