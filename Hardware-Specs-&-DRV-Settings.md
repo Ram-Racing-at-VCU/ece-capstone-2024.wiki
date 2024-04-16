@@ -1,3 +1,4 @@
+## Hardware 
 This is a complete reference calculation to use for testing. Actual parameters like PWM frequency and rise/fall times can be adjusted later.
 
 - Gate driver: [DRV8323RS](https://www.ti.com/lit/ds/symlink/drv8323r.pdf) (TI 3-phase smart gate driver, integrated buck regulator, current sense amplifiers, SPI configuration)
@@ -25,6 +26,7 @@ Design Procedure: See DRV datasheet page 63 for the original reference guide.
 | Sense resistor power rating | P_SENSE | 2 W |
 | System ambient temperature | T_A | 25 C |
 
+## Settings Applied
 **1. MOSFET Support**
 
 With sinusoidal commutation: max 111 nC Q_g (with our MOSFET, f_PWM(max) ~ 74 kHz)
