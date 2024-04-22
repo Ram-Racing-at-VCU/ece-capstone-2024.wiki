@@ -1,1 +1,3 @@
 Insert pictures and brief descriptions of the final iteration of the board and motor.
+
+<img width="661" alt="PCB Place and Route Cropped" src="https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/82905605/2cfc35fc-3af8-4224-8fa9-b7ee0ed20b7b">
