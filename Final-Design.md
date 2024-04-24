@@ -7,3 +7,5 @@ Insert pictures and brief descriptions of the final iteration of the board and m
 
 
 ![image](https://github.com/Ram-Racing-at-VCU/ece-capstone-2024/assets/82905605/6d8ad235-ba17-4e90-8506-312abe897a5d)
+
+Wheres higher quality image^^^
